@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.1</title>
+      <pubDate>Sat, 19 Dec 2026 21:48:58 +0700</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Feedback and crash reports, built in.</p><ul><li>Send Feedback from the menu bar or Settings: a bug, an idea or anything, with optional system info, shown in full before you send it as a GitHub issue or copy it anywhere</li><li>After a crash, Bakso offers to show you a short report to send; nothing is sent on its own (you can turn the question off in Settings)</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.1/Bakso-0.1.1.dmg" type="application/octet-stream" sparkle:edSignature="IOYFafqsq43ln52XMIyMxH+igofraE1Yy/A0Hh8u4sTWcKkgolcM6T/DFPJ0prAhC3ZTPgK2y1/gf8L7ja4XDg==" length="4463365" />
+    </item>
+    <item>
       <title>Bakso 0.1.0</title>
       <pubDate>Sat, 19 Dec 2026 20:55:24 +0700</pubDate>
       <sparkle:version>1</sparkle:version>
