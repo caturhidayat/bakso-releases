@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.4</title>
+      <pubDate>Tue, 22 Dec 2026 21:31:43 +0700</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Live streams that survive a bad connection.</p><ul><li>Bakso reconnects by itself when the stream drops, for up to 10 minutes; your full-quality recording carries on meanwhile</li><li>The notch shows how the stream is doing: a LIVE badge with the time on air, orange when the connection is weak, and a Wi-Fi sign while it reconnects. Hover over it for the quality and the upload rate</li><li>New &quot;Stream quality&quot; in Live: 1080p, 720p or 480p, for slower networks. The editable master always stays in full quality</li><li>Live is still an early test: try it with a Private or Unlisted stream first</li><li>Guide: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.4/Bakso-0.1.4.dmg" type="application/octet-stream" sparkle:edSignature="CLVlVoFWTpITUTmtpEIu9NKQHt9txt4kuKTM8BLEmMtG8RPSS7T3v3I6uNEcYpAd6aEdZHXrAh2hrAk2foNmBQ==" length="4711968" />
+    </item>
+    <item>
       <title>Bakso 0.1.3</title>
       <pubDate>Tue, 22 Dec 2026 20:58:32 +0700</pubDate>
       <sparkle:version>4</sparkle:version>
