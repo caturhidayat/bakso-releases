@@ -34,7 +34,11 @@ or let it open when Bakso starts.
 
 1. **Mode**
    - **Studio** — record first, then polish it in the editor (backgrounds, zoom, cuts, captions…).
-   - **Instant** — a 1080p MP4 is ready the moment you stop. You can still edit the recording later.
+   - **Instant** — a 1080p MP4 is ready the moment you stop.
+     **Keep editable master** (on by default) also saves the full-quality project, so you can edit
+     it later. Turn it off to save only the MP4: much less disk space and work for your Mac, but
+     the recording can't be edited in Bakso.
+   - **Live** — streams to YouTube while you record. See [Go live](#go-live-to-youtube-early-test).
 2. **What to record**
    - **Display** — a whole screen. With more than one monitor, click **Display**, then click
      **Record this display** on the screen you want.
@@ -67,6 +71,29 @@ the **bakso** bun; circle, rounded square and rectangle are there too.
 - Shortcuts: **⌥⌘P** pause/resume, **⌥⌘.** stop; **⌥⌘R** stops too.
 - The menu bar has **Stop Recording** and **Pause**.
 
+### Go live to YouTube (early test)
+
+Live streams your screen, camera, microphone and system audio in up to 1080p at 30 fps.
+
+1. Streaming must be enabled on your YouTube channel. The first time, YouTube can take up to
+   24 hours to turn it on.
+2. In **YouTube Studio**, choose **Create › Go live › Stream**. For a first try, set the visibility
+   to **Private** or **Unlisted**. Copy the **stream key**.
+3. In the recorder choose **Live**, click **Add…** and paste the key. It's kept in your Mac's
+   keychain and never shown again. Treat it like a password: anyone who has it can stream to your
+   channel.
+4. Click **Go Live**. Check the picture and sound in YouTube Studio, which runs some seconds behind.
+5. **Stop** in the island ends the stream. End the broadcast in YouTube Studio too.
+
+- **Only the Go Live button starts a stream.** The start shortcut always just records.
+- **Pause** keeps the stream open with a still picture and no sound.
+- **Keep editable master** also saves the full-quality project while you stream. Turn it off to
+  only stream.
+- **If the connection drops**, Bakso doesn't reconnect yet. With the master on, the recording
+  carries on; with it off, Bakso stops and tells you.
+- The picture keeps the shape of your screen, so YouTube may show black bars at the sides.
+- Plan for an upload speed of about 10 Mbps; the stream itself uses about 6.
+
 ### After you stop
 
 **Settings › General › When a recording stops** decides what happens:
@@ -83,13 +110,14 @@ Settings). If your Mac shuts down mid-recording, Bakso recovers it the next time
 ![The library](guide-images/02-library.png)
 
 Open it from the menu bar › **Recordings…** (⌘L) or the icon in the recorder.
-- **Sidebar:** Recordings, Exported, Not Exported. Hide or show it with the toolbar button or
-  **⌃⌘S**.
+- **Sidebar:** Recordings, Exported, Not Exported, and **Instant** (every Instant MP4, with or
+  without an editable master). Hide or show it with the toolbar button or **⌃⌘S**.
 - **Search** and **Sort** (newest, oldest, longest, largest) in the toolbar.
 - **Hover** over a thumbnail for **Edit** and **Play**. **Double-click** to open the editor.
-  **Right-click** for Export, Show in Finder and Move to Trash.
+  **Right-click** for Export, Show in Finder and Move to Trash. In **Instant**, double-click plays
+  the MP4; **Edit** is there when its master was kept.
 - Keyboard: ↑ ↓ select, **Return** opens, **⌘⌫** moves to the Trash, **⇧⌘R** shows in Finder,
-  **⌘1–3** switch sections.
+  **⌘1–4** switch sections.
 
 ## 4. Editor
 

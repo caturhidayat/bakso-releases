@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.3</title>
+      <pubDate>Tue, 22 Dec 2026 20:58:32 +0700</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Go live to YouTube, and a much better Instant mode.</p><ul><li>New Live mode (early test): stream your screen, camera, microphone and system audio straight to YouTube in up to 1080p, 30 fps. Paste your stream key once (it&#x27;s kept in your Mac&#x27;s keychain) and click Go Live. Try it with a Private or Unlisted stream first: if the connection drops, Bakso doesn&#x27;t reconnect on its own yet, and the picture keeps your screen&#x27;s shape, so YouTube may show black bars</li><li>Instant recordings now mix the microphone with the system audio and show the cursor</li><li>New &quot;Keep editable master&quot; switch for Instant and Live: turn it off to skip the full-quality project, which saves a lot of disk space and work for your Mac</li><li>The library has an Instant section with all your Instant MP4s</li><li>Guide: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.3/Bakso-0.1.3.dmg" type="application/octet-stream" sparkle:edSignature="gZDDFV8UDOtMAy12kzsHk3y6r2DILQsgvKIUrKpiJ36wnBmT1v1Tmu//3gMg3IoKL9hLWCoWsFbCl3PIra+PCw==" length="4651739" />
+    </item>
+    <item>
       <title>Bakso 0.1.2</title>
       <pubDate>Tue, 22 Dec 2026 10:45:23 +0700</pubDate>
       <sparkle:version>3</sparkle:version>
