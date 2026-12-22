@@ -184,6 +184,10 @@ Click **Export** in the editor's toolbar (or right-click a recording in the Libr
 - **Output size** (toolbar): Original, 4K, 1440p, 1080p (upright sizes in portrait).
 - Export progress shows in the toolbar; when it's done, click **Show in Finder**.
 - Exported files are saved next to the `.bks` project.
+- **Separate audio tracks** (Settings › Export, or the Export menu): the file also carries the
+  microphone and the system audio as their own named tracks next to the mix, in a `.mov`, so
+  Final Cut, Premiere or Resolve can level them apart. Players still play only the mix.
+  (Not for the YouTube, X and chat presets.)
 
 ## 6. Settings
 

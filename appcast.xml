@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.2</title>
+      <pubDate>Tue, 22 Dec 2026 10:45:23 +0700</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Separate audio tracks for video editors.</p><ul><li>New option &quot;Separate audio tracks&quot; (Settings › Export or the editor&#x27;s Export menu): exports also carry the microphone and the system audio as their own named tracks next to the mix, in a .mov, so Final Cut, Premiere or DaVinci Resolve can level them apart. Players still play only the mix.</li><li>Portrait exports with the YouTube preset now use the 1080p bitrate (much smaller files)</li><li>The user guide is now online: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.2/Bakso-0.1.2.dmg" type="application/octet-stream" sparkle:edSignature="HrhF2blDs60+Uwnnol+UvNk0dYcmg01+DX1m9DKuww6LcJGakstO+Y1mXL8cgBDt11vcZLowUF478GNEwtRHAw==" length="4482755" />
+    </item>
+    <item>
       <title>Bakso 0.1.1</title>
       <pubDate>Sat, 19 Dec 2026 21:48:58 +0700</pubDate>
       <sparkle:version>2</sparkle:version>
