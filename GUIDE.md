@@ -73,7 +73,7 @@ the **bakso** bun; circle, rounded square and rectangle are there too.
 
 ### Go live to YouTube (early test)
 
-Live streams your screen, camera, microphone and system audio in up to 1080p at 30 fps.
+Live streams your screen, camera, microphone and system audio at 30 fps, in 1080p, 720p or 480p.
 
 1. Streaming must be enabled on your YouTube channel. The first time, YouTube can take up to
    24 hours to turn it on.
@@ -82,17 +82,30 @@ Live streams your screen, camera, microphone and system audio in up to 1080p at 
 3. In the recorder choose **Live**, click **Add…** and paste the key. It's kept in your Mac's
    keychain and never shown again. Treat it like a password: anyone who has it can stream to your
    channel.
-4. Click **Go Live**. Check the picture and sound in YouTube Studio, which runs some seconds behind.
-5. **Stop** in the island ends the stream. End the broadcast in YouTube Studio too.
+4. Pick the **Stream quality** your upload speed can carry (see the table below).
+5. Click **Go Live**. Check the picture and sound in YouTube Studio, which runs some seconds behind.
+6. **Stop** in the island ends the stream. End the broadcast in YouTube Studio too.
 
 - **Only the Go Live button starts a stream.** The start shortcut always just records.
 - **Pause** keeps the stream open with a still picture and no sound.
 - **Keep editable master** also saves the full-quality project while you stream. Turn it off to
   only stream.
-- **If the connection drops**, Bakso doesn't reconnect yet. With the master on, the recording
-  carries on; with it off, Bakso stops and tells you.
+- **The notch shows how it's going:** a red **LIVE** badge and the time on air. Hover over it for the
+  quality and the upload rate. The rate falls when little moves on screen; that's normal. An orange
+  badge means the connection is too slow and some frames are left out.
+- **If the connection drops**, Bakso reconnects by itself for up to 10 minutes. The notch shows an
+  orange Wi-Fi sign meanwhile, and viewers go on from the present moment. If the stream can't come
+  back, a recording with a master carries on; without one, Bakso stops and tells you.
 - The picture keeps the shape of your screen, so YouTube may show black bars at the sides.
-- Plan for an upload speed of about 10 Mbps; the stream itself uses about 6.
+
+| Stream quality | Uses about | Upload speed to have |
+| --- | --- | --- |
+| 1080p | 6 Mbps | 10 Mbps |
+| 720p | 3 Mbps | 5 Mbps |
+| 480p (small text gets hard to read) | 1.2 Mbps | 2 Mbps |
+
+On weak or unsteady Wi-Fi, start with 720p. The quality can't be changed during a stream. The
+editable master is always full quality, whatever you stream in.
 
 ### After you stop
 
