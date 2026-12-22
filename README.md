@@ -3,6 +3,8 @@
 Downloads and the update feed for **Bakso**, crisp screen recording for the Mac.
 The app's source is not here; this repository holds only the builds.
 
+📖 **[User guide](GUIDE.md)** — recording, editing, exporting, shortcuts and troubleshooting.
+
 ## Install (beta)
 
 1. Download the latest `Bakso-x.y.z.dmg` from [Releases](https://github.com/caturhidayat/bakso-releases/releases).

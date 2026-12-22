@@ -1,0 +1,261 @@
+# Bakso User Guide
+
+Bakso records your Mac's screen as sharp as the original, then helps you tidy it up, cut it and
+share it. This guide covers the **0.1.x** beta (macOS 14 or later).
+
+**Contents:** [Install](#1-install) · [Record](#2-record) · [Library](#3-library-recordings) ·
+[Editor](#4-editor) · [Export](#5-export) · [Settings](#6-settings) · [Shortcuts](#7-shortcuts) ·
+[Updates & feedback](#8-updates-and-feedback) · [Troubleshooting](#9-troubleshooting)
+
+---
+
+## 1. Install
+
+1. Download the latest `Bakso-x.y.z.dmg` from the
+   [releases page](https://github.com/caturhidayat/bakso-releases/releases).
+2. Open the DMG and drag **Bakso** to **Applications**.
+3. Open Bakso from Applications. This beta isn't notarized by Apple yet, so macOS stops it the
+   first time: open **System Settings › Privacy & Security**, scroll down, click **Open Anyway**
+   and confirm. You only do this once.
+4. **Permissions.** Bakso asks when it needs them:
+   - **Screen Recording** — required to record the screen. After you allow it, macOS asks to quit
+     and reopen Bakso; choose **Quit & Reopen**.
+   - **Camera** and **Microphone** — only when you turn them on.
+
+Bakso lives in the **menu bar** (the bakso silhouette). While one of its windows is open it also
+shows in the **Dock**; click the Dock icon to open the recorder.
+
+## 2. Record
+
+![The recorder window](guide-images/01-recorder-window.png)
+
+Open the **recorder** from the menu bar › **New Recording…** (⌘N), by clicking Bakso in the Dock,
+or let it open when Bakso starts.
+
+1. **Mode**
+   - **Studio** — record first, then polish it in the editor (backgrounds, zoom, cuts, captions…).
+   - **Instant** — a 1080p MP4 is ready the moment you stop. You can still edit the recording later.
+2. **What to record**
+   - **Display** — a whole screen. With more than one monitor, click **Display**, then click
+     **Record this display** on the screen you want.
+   - **Window** — one window; it's recorded even when other windows cover it. Click to pick it
+     from a list.
+   - **Area** — drag a rectangle on the screen, then press **Return** (Esc cancels).
+   - The ▾ in each card's corner opens quick choices.
+3. **Inputs** — **Camera**, **Microphone** and **System audio** (sound from apps and the Mac).
+   Click the device name under each title to pick another camera or microphone.
+4. **Countdown** — under the Start button: Off, 3, 5 or 10 seconds.
+5. Click **Start Recording** (or press ⌥⌘R in any app).
+
+![Choosing a display](guide-images/16-display-picker.png)
+
+### The camera bubble
+
+With the camera on, its bubble shows on screen before and during recording. Its default shape is
+the **bakso** bun; circle, rounded square and rectangle are there too.
+- **Hover over the bubble** for a small toolbar: smaller, larger, shape, mirror, camera off.
+- **Drag the bubble** to another corner; it snaps to the nearest one.
+- The bubble is **not captured** in the screen video. The camera is recorded as its own track and
+  placed where the bubble was when you export — so you can still change it in the editor.
+
+### While recording
+
+![The island while recording](guide-images/15-island-recording-hover.png)
+
+- A red dot and the recording time sit beside the **notch**. Hover over the notch for **Pause** and
+  **Stop**. (On a Mac without a notch, the island is a pill at the top centre.)
+- Shortcuts: **⌥⌘P** pause/resume, **⌥⌘.** stop; **⌥⌘R** stops too.
+- The menu bar has **Stop Recording** and **Pause**.
+
+### After you stop
+
+**Settings › General › When a recording stops** decides what happens:
+- **Open the editor** — straight to the editor (default).
+- **Export an MP4** — exports with your default preset, then shows the file.
+- **Instant MP4 (ready at stop)** — a 1080p MP4 is already written when you stop.
+- **Show the recording in Finder** — keeps the `.bks` project for later.
+
+Recordings are saved as **`.bks`** projects in **Movies › Bakso** (you can change the folder in
+Settings). If your Mac shuts down mid-recording, Bakso recovers it the next time it opens.
+
+## 3. Library (Recordings)
+
+![The library](guide-images/02-library.png)
+
+Open it from the menu bar › **Recordings…** (⌘L) or the icon in the recorder.
+- **Sidebar:** Recordings, Exported, Not Exported. Hide or show it with the toolbar button or
+  **⌃⌘S**.
+- **Search** and **Sort** (newest, oldest, longest, largest) in the toolbar.
+- **Hover** over a thumbnail for **Edit** and **Play**. **Double-click** to open the editor.
+  **Right-click** for Export, Show in Finder and Move to Trash.
+- Keyboard: ↑ ↓ select, **Return** opens, **⌘⌫** moves to the Trash, **⇧⌘R** shows in Finder,
+  **⌘1–3** switch sections.
+
+## 4. Editor
+
+![The editor](guide-images/09-editor-style.png)
+
+**Layout:** toolbar on top, preview in the middle, settings on the right, timeline at the bottom.
+Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧⌘Z).
+
+### Timeline
+- **Clip** — the recording as a strip of frames. Drag the **yellow handles** at either end to
+  **trim**. Click or drag to move the red playhead.
+- **Zoom**, **Camera** and **Captions** — blocks on their own tracks. Click empty space to add one,
+  drag a block to move it, drag its edges to change its length, click × or press **Delete** to
+  remove it.
+- Zoom the timeline with −/+ (⌘− / ⌘+) or the slider.
+
+### Tabs on the right
+- **Clip** — split, speed and volume per part (see below).
+- **Style** — background (gradient or colour), padding, rounded corners, shadow.
+  **Screen only** removes all styling; **Reset style** brings back the defaults.
+- **Zoom** — **Auto from clicks** adds a zoom at every click; **Add** puts one at the playhead.
+  Select a zoom to set its magnification and whether it follows **the cursor** or **the centre**.
+  Bakso tells you how far you can zoom and stay pixel-sharp at the chosen output size.
+- **Cursor** — show or hide it, click rings, size and smoothing. The cursor is redrawn from data,
+  so it stays sharp when zoomed.
+- **Camera** — shape, corner, size, mirror; and **Parts** to hide or move the camera for part of
+  the video (**Hide camera** / **Move camera**).
+- **Captions** — automatic captions (see below).
+
+### Split, delete, speed, volume
+
+![Cuts and speed](guide-images/11-editor-cut-and-speed.png)
+
+1. Put the playhead where you want and press **S** (or **Split**) to split the clip.
+2. Click a part. In the **Clip** tab:
+   - **Speed** 0.5× – 4× (voices keep their pitch),
+   - **Volume** 0–200% or **Mute**,
+   - **Delete Part** (or the **Delete** button on the part) cuts it out.
+3. A cut part stays on the timeline, striped; click **Restore** to bring it back. Right-click a
+   split line to remove it. **Final length** shows how long the finished video is.
+
+### Crop
+
+![Crop](guide-images/13b-editor-crop.png)
+
+Click **Crop** in the toolbar, drag the frame (or its corners), or lock it to Free / 16:9 / 4:3 /
+1:1 / 9:16, then click **Crop**. The screen stays 1:1, so cropping never blurs it.
+
+### Portrait 9:16 (Shorts, Reels, TikTok)
+
+![Portrait](guide-images/13-editor-portrait.png)
+
+Choose **Portrait 9:16** in the toolbar. The screen fills the top and follows the cursor; your
+camera fills the bottom (set its height in the **Camera** tab). The output becomes 1080×1920.
+One recording can be exported both landscape and portrait.
+
+### Automatic captions
+
+![Captions](guide-images/12-editor-captions.png)
+
+Requires **macOS 26**.
+1. **Captions** tab → pick the language (English, Indonesian and about 50 more) → **Make Captions**.
+   The first time, the language's model downloads once.
+2. Speech is recognised **on your Mac**; nothing is sent anywhere.
+3. Edit the text right in the **Lines** list; move or retime lines on the Captions track.
+4. Choose **Show in the video**, the position (bottom or top) and the text size, or
+   **Export Subtitles (.srt)**.
+
+Note: some languages (Indonesian, for example) come without punctuation, and recognition can mishear
+words — read the lines before you export.
+
+### Preview
+- **1/4 · Half · Full** — preview quality (lower plays big recordings more smoothly). Exports are
+  always full quality.
+- **⤢** (⌃⌘F) — play full screen. **Space** plays/pauses, ←/→ jump, **Esc** comes back.
+- Editor keys: **Space** play/pause, **←/→** one frame, **⇧←/⇧→** one second.
+
+## 5. Export
+
+Click **Export** in the editor's toolbar (or right-click a recording in the Library).
+
+| Preset | For |
+| --- | --- |
+| **Original** | The master as recorded, not re-encoded (becomes Crisp when there are trims, cuts or styling) |
+| **Crisp (HEVC 10-bit)** | The best quality in a small file |
+| **Compatible (H.264)** | Players and sites without HEVC |
+| **YouTube** | H.264 up to 4K at YouTube's recommended bitrates |
+| **X / Twitter** | H.264 up to 1080p |
+| **Slack & chat** | H.264 1080p, small files |
+| **GIF** | 10 fps, up to 960 px |
+
+- **Output size** (toolbar): Original, 4K, 1440p, 1080p (upright sizes in portrait).
+- Export progress shows in the toolbar; when it's done, click **Show in Finder**.
+- Exported files are saved next to the `.bks` project.
+
+## 6. Settings
+
+Open them from the menu bar › **Settings…** (⌘,) or the ⚙︎ button in the recorder.
+
+![Settings](guide-images/04-settings-general.png)
+
+- **General** — what happens when a recording stops, the countdown, opening the recorder when
+  Bakso starts, opening at login, the **save folder** (**Change…**), updates and feedback.
+- **Recording** — tracks recorded by default (system audio, microphone, camera, key presses) and
+  the master quality (HEVC 10-bit recommended; ProRes for professional workflows).
+- **Export** — the default preset.
+- **Shortcuts** — change every shortcut (see below).
+- **Permissions** — what's allowed, with buttons to allow the rest.
+
+## 7. Shortcuts
+
+Change any of them in **Settings › Shortcuts**: click a shortcut and press the new keys
+(Esc cancels, Delete clears it).
+
+![Shortcuts](guide-images/07-settings-shortcuts.png)
+
+| Action | Default | Works |
+| --- | --- | --- |
+| Start recording | ⌥⌘R | In every app |
+| Stop recording | ⌥⌘. | In every app |
+| Pause / resume | ⌥⌘P | In every app |
+| Recorder window | ⌘N | Bakso |
+| Recordings | ⌘L | Bakso |
+| Library sidebar | ⌃⌘S | Library |
+| Refresh / Open / Trash / Show in Finder | ⌘R / ⌘O / ⌘⌫ / ⇧⌘R | Library |
+| Play / pause | Space | Editor |
+| Split | S | Editor |
+| Full screen | ⌃⌘F | Editor |
+| Delete selection | Delete | Editor |
+| Undo / Redo | ⌘Z / ⇧⌘Z | Editor |
+
+## 8. Updates and feedback
+
+- **Updates** — Bakso checks for updates once a day and installs them in place; your permissions
+  stay granted. Check now from the menu bar › **Check for Updates…**. Every update is verified
+  with Bakso's signing key before it installs.
+- **Send Feedback…** (menu bar or Settings) — pick Bug / Idea / Other, write a message and include
+  system info if you like. See everything under **What will be sent**, then **Open GitHub Issue**
+  or **Copy** it into a chat or an email.
+- **After a crash**, Bakso asks whether you'd like to send a report. Nothing is sent without your
+  say-so, and you can turn the question off in Settings.
+
+## 9. Troubleshooting
+
+**"Screen Recording is off" even though I allowed it.**
+Quit Bakso (menu bar › Quit Bakso) and open it again — macOS applies the permission only after a
+relaunch. Still off? In **System Settings › Privacy & Security › Screen & System Audio Recording**,
+select Bakso, click **−** to remove it, open Bakso again and allow it once more.
+
+**My Mac won't open Bakso ("Apple could not verify…").**
+See step 3 of [Install](#1-install): System Settings › Privacy & Security › **Open Anyway**.
+
+**The camera or microphone isn't recorded.**
+Check that its switch is on in the recorder, that the right device is selected, and that it's
+allowed in **Settings › Permissions**.
+
+**Captions aren't available.**
+Captions need macOS 26. The first time you use a language, its model has to download (internet
+needed once).
+
+**Recordings on my external monitor look less sharp.**
+Bakso records each monitor at its native resolution. A 1080p monitor at 1× gives a 1920×1080
+video — not as sharp as a Retina screen.
+
+**Where are my recordings?**
+In **Movies › Bakso**, or the folder you chose in Settings › General. Open it from the menu bar ›
+Recordings… or the folder link in the Library's sidebar.
+
+**Still stuck?** Use **Send Feedback…** and tell us the steps you took.
