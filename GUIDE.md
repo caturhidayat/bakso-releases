@@ -200,14 +200,15 @@ Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧�
 In the **Clip** tab, under **Microphone** (nothing needs to be selected):
 - **Reduce noise** keeps only your voice: fans, hum and keyboard sounds go. Leave it off when you
   record singing or an instrument, because it removes those too.
-- **Even out volume** brings soft and loud words to about the same level, without clipping.
+- **Full, even volume** makes your voice as loud as in other videos, soft and loud words alike,
+  without clipping. It's on for new recordings.
 - **Lower system audio while talking** turns music and app sounds down under your voice and brings
   them back after.
 
 It all happens on your Mac, and the recorded microphone is kept: turn a switch off and you hear the
 original again. The first time takes a moment for a long recording.
 
-To have it on for every new recording, and in Instant files and live streams, set it in
+To choose what new recordings, Instant files and live streams start with, set it in
 **Settings › Recording › Microphone clean-up**. An Instant file or a stream made without the
 editable copy can't be changed afterwards.
 
