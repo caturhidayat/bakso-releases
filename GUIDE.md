@@ -249,7 +249,9 @@ words — read the lines before you export.
 
 ## 5. Export
 
-Click **Export** in the editor's toolbar (or right-click a recording in the Library).
+Click **Export** in the editor's toolbar (⌘E), pick what the video is for, then click **Export**.
+Each choice shows the size the video will have. Your default preset (Settings › Export) is already
+picked. You can also right-click a recording in the Library.
 
 | Preset | For |
 | --- | --- |
@@ -262,9 +264,10 @@ Click **Export** in the editor's toolbar (or right-click a recording in the Libr
 | **GIF** | 10 fps, up to 960 px |
 
 - **Output size** (toolbar): Original, 4K, 1440p, 1080p (upright sizes in portrait).
-- Export progress shows in the toolbar; when it's done, click **Show in Finder**.
+- Export progress shows in the toolbar and in the notch; click **✕** (or **Cancel**) to stop it. When
+  it's done, click **Show in Finder**. A new export replaces the earlier file only once it's complete.
 - Exported files are saved next to the `.bks` project.
-- **Separate audio tracks** (Settings › Export, or the Export menu): the file also carries the
+- **Separate audio tracks** (in the export window, or Settings › Export): the file also carries the
   microphone and the system audio as their own named tracks next to the mix, in a `.mov`, so
   Final Cut, Premiere or Resolve can level them apart. Players still play only the mix.
   (Not for the YouTube, X and chat presets.)
