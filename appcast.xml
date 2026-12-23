@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.7</title>
+      <pubDate>Wed, 23 Dec 2026 21:25:24 +0700</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Your voice, as loud as it should be.</p><ul><li>Recordings no longer sound quiet: your voice is brought up to the usual loudness of online videos, soft and loud words alike, without clipping. Steady room noise isn&#x27;t raised before you speak</li><li>It&#x27;s on for new recordings, Instant files and live streams. To change it, right-click the microphone in the recorder and use &quot;Full, even volume&quot; (before: &quot;Even out volume&quot;)</li><li>For a recording you already have, open it in the editor and turn on Clip › Microphone › Full, even volume. The original recording is never changed</li><li>If you hear noise between your words, turn on Reduce noise as well</li><li>Guide: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.7/Bakso-0.1.7.dmg" type="application/octet-stream" sparkle:edSignature="Yd41+qlCV45aV5vMcOAqhW1wQfhQU5A+GolJwkdaZNhlBCMquLUMX08Zyd3BpJgCBQiYiflS/t1dfoGj2f0HDg==" length="4896170" />
+    </item>
+    <item>
       <title>Bakso 0.1.6</title>
       <pubDate>Wed, 23 Dec 2026 19:42:43 +0700</pubDate>
       <sparkle:version>7</sparkle:version>
