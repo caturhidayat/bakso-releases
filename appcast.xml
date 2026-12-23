@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.8</title>
+      <pubDate>Wed, 23 Dec 2026 22:42:50 +0700</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new editor, and one look for all of Bakso.</p><ul><li>The video is about a third larger, on a calm dark surround</li><li>All settings are in one tall panel. Fold away what you don&#x27;t need; a folded card still says what it&#x27;s set to</li><li>Click a zoom, a camera part, a caption or a part of the clip, and the panel shows only its settings. Esc goes back</li><li>The timeline shows time to a tenth of a second, and + Add puts a zoom, a camera part or a caption at the playhead</li><li>The output size is now in the Export window. Preview quality and Delete Recording are in the ⋯ menu</li><li>The library, the recorder and Settings match the editor. Bakso is dark by default; choose Light or System in Settings › General › Appearance</li><li>Fixed: switching to Portrait and back no longer changes the export size from Original to 1080p</li><li>Guide, with new pictures: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.8/Bakso-0.1.8.dmg" type="application/octet-stream" sparkle:edSignature="n2iIK95bibTrC4IeaKNVm7Mysetj6WDM1nL2rlszV8ASajtK9+J0T1+qM3IxkaBOv0KBkkggBK4+FnPk8QwlAQ==" length="5055464" />
+    </item>
+    <item>
       <title>Bakso 0.1.7</title>
       <pubDate>Wed, 23 Dec 2026 21:25:24 +0700</pubDate>
       <sparkle:version>8</sparkle:version>
