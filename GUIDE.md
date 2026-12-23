@@ -27,17 +27,18 @@ shows in the **Dock**; click the Dock icon to open the recorder.
 
 ## 2. Record
 
-![The recorder window](guide-images/01-recorder-window.png)
+![The recorder](guide-images/01-recorder-window.png)
 
 Open the **recorder** from the menu bar › **New Recording…** (⌘N), by clicking Bakso in the Dock,
-or let it open when Bakso starts.
+or let it open when Bakso starts. It's one floating row: point at an icon to see what it is, drag
+the row to move it, press **Esc** to close it. From left to right:
 
 1. **Mode**
    - **Studio** — record first, then polish it in the editor (backgrounds, zoom, cuts, captions…).
    - **Instant** — a 1080p MP4 is ready the moment you stop.
-     **Keep editable master** (on by default) also saves the full-quality project, so you can edit
-     it later. Turn it off to save only the MP4: much less disk space and work for your Mac, but
-     the recording can't be edited in Bakso.
+     **Keep Editable Copy** (in Options, on by default) also saves the full-quality project, so you
+     can edit it later. Turn it off to save only the MP4: much less disk space and work for your
+     Mac, but the recording can't be edited in Bakso.
    - **Live** — streams to YouTube while you record. See [Go live](#go-live-to-youtube-early-test).
 2. **What to record**
    - **Display** — a whole screen. With more than one monitor, click **Display**, then click
@@ -45,11 +46,15 @@ or let it open when Bakso starts.
    - **Window** — one window; it's recorded even when other windows cover it. Click to pick it
      from a list.
    - **Area** — drag a rectangle on the screen, then press **Return** (Esc cancels).
-   - The ▾ in each card's corner opens quick choices.
-3. **Inputs** — **Camera**, **Microphone** and **System audio** (sound from apps and the Mac).
-   Click the device name under each title to pick another camera or microphone.
-4. **Countdown** — under the Start button: Off, 3, 5 or 10 seconds.
-5. Click **Start Recording** (or press ⌥⌘R in any app).
+   - Click the chosen one again to pick another screen, window or area.
+3. **Camera**, **microphone** and **system audio** (sound from apps and the Mac) — click to turn
+   each on or off. Right-click the camera or the microphone to pick another one; the microphone's
+   menu also has the [clean-up](#clean-up-the-microphone) switches.
+4. **Recordings** opens your [library](#3-library-recordings). The recorder and the camera close;
+   the recorder is back when you close the library.
+5. **Options** (⋯) — the countdown (Off, 3, 5 or 10 seconds), what the mode adds, the devices and
+   Settings.
+6. The teal button **starts recording** (or press ⌥⌘R in any app).
 
 ![Choosing a display](guide-images/16-display-picker.png)
 
@@ -79,16 +84,16 @@ Live streams your screen, camera, microphone and system audio at 30 fps, in 1080
    24 hours to turn it on.
 2. In **YouTube Studio**, choose **Create › Go live › Stream**. For a first try, set the visibility
    to **Private** or **Unlisted**. Copy the **stream key**.
-3. In the recorder choose **Live**, click **Add…** and paste the key. It's kept in your Mac's
+3. In the recorder choose **Live**, click the key button at the right end and paste the key. It's kept in your Mac's
    keychain and never shown again. Treat it like a password: anyone who has it can stream to your
    channel.
-4. Pick the **Stream quality** your upload speed can carry (see the table below).
-5. Click **Go Live**. Check the picture and sound in YouTube Studio, which runs some seconds behind.
+4. In **Options** (⋯), pick the **Stream Quality** your upload speed can carry (see the table below).
+5. Click the teal button to **go live**. Check the picture and sound in YouTube Studio, which runs some seconds behind.
 6. **Stop** in the island ends the stream. End the broadcast in YouTube Studio too.
 
-- **Only the Go Live button starts a stream.** The start shortcut always just records.
+- **Only that button, with Live chosen, starts a stream.** The start shortcut always just records.
 - **Pause** keeps the stream open with a still picture and no sound.
-- **Keep editable master** also saves the full-quality project while you stream. Turn it off to
+- **Keep Editable Copy** (in Options) also saves the full-quality project while you stream. Turn it off to
   only stream.
 - **The notch shows how it's going:** a red **LIVE** badge and the time on air. Hover over it for the
   quality and the upload rate. The rate falls when little moves on screen; that's normal. An orange
@@ -96,7 +101,25 @@ Live streams your screen, camera, microphone and system audio at 30 fps, in 1080
 - **If the connection drops**, Bakso reconnects by itself for up to 10 minutes. The notch shows an
   orange Wi-Fi sign meanwhile, and viewers go on from the present moment. If the stream can't come
   back, a recording with a master carries on; without one, Bakso stops and tells you.
-- The picture keeps the shape of your screen, so YouTube may show black bars at the sides.
+- The stream is always 16:9. A screen or window of another shape sits on a teal background, so there
+  are no black bars.
+
+**Scenes.** With the camera on when you go live, hover over the notch to choose what viewers see:
+
+| Scene | Viewers see | Shortcut |
+| --- | --- | --- |
+| Screen + Camera | Your screen with the camera bubble | ⌥⌘1 |
+| Screen only | Your screen | ⌥⌘2 |
+| Camera only | Your camera, filling the picture; your screen isn't shown | ⌥⌘3 |
+
+The camera flows from one place to the next: its bubble grows into the full picture and shrinks back.
+
+The shortcuts work in every app, but only while you're live. The notch drops down for a moment to show
+the scene that's on. With **Keep Editable Copy**, the screen and the camera are recorded whole
+whatever the scene, and the changes appear in the editor's camera track, where you can move or delete
+them.
+
+**Quality.**
 
 | Stream quality | Uses about | Upload speed to have |
 | --- | --- | --- |
@@ -105,7 +128,7 @@ Live streams your screen, camera, microphone and system audio at 30 fps, in 1080
 | 480p (small text gets hard to read) | 1.2 Mbps | 2 Mbps |
 
 On weak or unsteady Wi-Fi, start with 720p. The quality can't be changed during a stream. The
-editable master is always full quality, whatever you stream in.
+editable copy is always full quality, whatever you stream in.
 
 ### After you stop
 
@@ -124,7 +147,7 @@ Settings). If your Mac shuts down mid-recording, Bakso recovers it the next time
 
 Open it from the menu bar › **Recordings…** (⌘L) or the icon in the recorder.
 - **Sidebar:** Recordings, Exported, Not Exported, and **Instant** (every Instant MP4, with or
-  without an editable master). Hide or show it with the toolbar button or **⌃⌘S**.
+  without an editable copy). Hide or show it with the toolbar button or **⌃⌘S**.
 - **Search** and **Sort** (newest, oldest, longest, largest) in the toolbar.
 - **Hover** over a thumbnail for **Edit** and **Play**. **Double-click** to open the editor.
   **Right-click** for Export, Show in Finder and Move to Trash. In **Instant**, double-click plays
@@ -148,7 +171,7 @@ Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧�
 - Zoom the timeline with −/+ (⌘− / ⌘+) or the slider.
 
 ### Tabs on the right
-- **Clip** — split, speed and volume per part (see below).
+- **Clip** — split, speed and volume per part (see below), and **Microphone** clean-up.
 - **Style** — background (gradient or colour), padding, rounded corners, shadow.
   **Screen only** removes all styling; **Reset style** brings back the defaults.
 - **Zoom** — **Auto from clicks** adds a zoom at every click; **Add** puts one at the playhead.
@@ -171,6 +194,22 @@ Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧�
    - **Delete Part** (or the **Delete** button on the part) cuts it out.
 3. A cut part stays on the timeline, striped; click **Restore** to bring it back. Right-click a
    split line to remove it. **Final length** shows how long the finished video is.
+
+### Clean up the microphone
+
+In the **Clip** tab, under **Microphone** (nothing needs to be selected):
+- **Reduce noise** keeps only your voice: fans, hum and keyboard sounds go. Leave it off when you
+  record singing or an instrument, because it removes those too.
+- **Even out volume** brings soft and loud words to about the same level, without clipping.
+- **Lower system audio while talking** turns music and app sounds down under your voice and brings
+  them back after.
+
+It all happens on your Mac, and the recorded microphone is kept: turn a switch off and you hear the
+original again. The first time takes a moment for a long recording.
+
+To have it on for every new recording, and in Instant files and live streams, set it in
+**Settings › Recording › Microphone clean-up**. An Instant file or a stream made without the
+editable copy can't be changed afterwards.
 
 ### Crop
 
@@ -232,14 +271,15 @@ Click **Export** in the editor's toolbar (or right-click a recording in the Libr
 
 ## 6. Settings
 
-Open them from the menu bar › **Settings…** (⌘,) or the ⚙︎ button in the recorder.
+Open them from the menu bar › **Settings…** (⌘,) or **Options** (⋯) in the recorder.
 
 ![Settings](guide-images/04-settings-general.png)
 
 - **General** — what happens when a recording stops, the countdown, opening the recorder when
   Bakso starts, opening at login, the **save folder** (**Change…**), updates and feedback.
 - **Recording** — tracks recorded by default (system audio, microphone, camera, key presses) and
-  the master quality (HEVC 10-bit recommended; ProRes for professional workflows).
+  the master quality (HEVC 10-bit recommended; ProRes for professional workflows), and
+  **Microphone clean-up**.
 - **Export** — the default preset.
 - **Shortcuts** — change every shortcut (see below).
 - **Permissions** — what's allowed, with buttons to allow the rest.
@@ -256,6 +296,7 @@ Change any of them in **Settings › Shortcuts**: click a shortcut and press the
 | Start recording | ⌥⌘R | In every app |
 | Stop recording | ⌥⌘. | In every app |
 | Pause / resume | ⌥⌘P | In every app |
+| Live scenes: Screen + Camera / Screen only / Camera only | ⌥⌘1 / ⌥⌘2 / ⌥⌘3 | In every app, while live |
 | Recorder window | ⌘N | Bakso |
 | Recordings | ⌘L | Bakso |
 | Library sidebar | ⌃⌘S | Library |
