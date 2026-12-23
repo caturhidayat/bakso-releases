@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.5</title>
+      <pubDate>Wed, 23 Dec 2026 13:32:31 +0700</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A simpler recorder, a cleaner microphone, and scenes for Live.</p><ul><li>The recorder is now one floating row of icons: choose the mode and what to record, then press the teal button. Point at an icon to see what it is; right-click the camera or the microphone to pick another one</li><li>Microphone clean-up: reduce background noise, even out your volume, and lower the system audio while you talk. Turn it on by right-clicking the microphone, or in the editor afterwards; the original recording is never changed</li><li>Live scenes: switch between Screen + Camera, Screen only and Camera only while you stream, from the notch or with ⌥⌘1, ⌥⌘2 and ⌥⌘3. The stream is always 16:9</li><li>Opening Recordings turns the camera off; the recorder comes back when you close Recordings</li><li>&quot;Reset style&quot; in the editor no longer drops your speeds, volumes and captions</li><li>Live and microphone clean-up are still early tests: try them with a short recording or a Private stream first</li><li>Guide: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.5/Bakso-0.1.5.dmg" type="application/octet-stream" sparkle:edSignature="Hy6BHZBlfCMN2Hxg96iF0Gxz43Z5y/qEmlSgoFb+ZqPYghgDC+51hjFCrLl0ISrL6rPam5qaKI7rMJ2pKgqWDA==" length="4814154" />
+    </item>
+    <item>
       <title>Bakso 0.1.4</title>
       <pubDate>Tue, 22 Dec 2026 21:31:43 +0700</pubDate>
       <sparkle:version>5</sparkle:version>
