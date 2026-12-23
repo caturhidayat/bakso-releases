@@ -159,28 +159,33 @@ Open it from the menu bar › **Recordings…** (⌘L) or the icon in the record
 
 ![The editor](guide-images/09-editor-style.png)
 
-**Layout:** toolbar on top, preview in the middle, settings on the right, timeline at the bottom.
+**Layout:** the video on the left with the timeline under it, settings on the right. Bakso's
+windows are dark, so you judge the video's colours against a neutral surround; for a light look, or
+the same as your Mac, see **Settings › General › Appearance**.
 Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧⌘Z).
 
 ### Timeline
-- **Clip** — the recording as a strip of frames. Drag the **yellow handles** at either end to
-  **trim**. Click or drag to move the red playhead.
+- **Clip** — the recording as a strip of frames. Drag the **handles** at either end to
+  **trim**. Click or drag to move the playhead, which shows the time to a tenth of a second.
 - **Zoom**, **Camera** and **Captions** — blocks on their own tracks. Click empty space to add one,
-  drag a block to move it, drag its edges to change its length, click × or press **Delete** to
-  remove it.
+  drag a block to move it, drag its edges to change its length, press **Delete** to remove it.
+- **+ Add** puts a zoom, a camera part or a caption at the playhead.
 - Zoom the timeline with −/+ (⌘− / ⌘+) or the slider.
 
-### Tabs on the right
-- **Clip** — split, speed and volume per part (see below), and **Microphone** clean-up.
-- **Style** — background (gradient or colour), padding, rounded corners, shadow.
-  **Screen only** removes all styling; **Reset style** brings back the defaults.
-- **Zoom** — **Auto from clicks** adds a zoom at every click; **Add** puts one at the playhead.
+### Settings on the right
+Click a card's name to unfold it; a folded card says what it is set to. Click something on the
+timeline to see only its settings, and **‹** (or **Esc**) to go back.
+- **Clip** — speed and volume, for the whole clip or per part (see below).
+- **Voice** — microphone clean-up.
+- **Background** — the backdrop (gradient or colour), padding, rounded corners, shadow.
+  **Screen Only** removes padding, corners and shadow; **Reset** brings back the defaults.
+- **Zoom** — **From Clicks** adds a zoom at every click; **Add** puts one at the playhead.
   Select a zoom to set its magnification and whether it follows **the cursor** or **the centre**.
   Bakso tells you how far you can zoom and stay pixel-sharp at the chosen output size.
 - **Cursor** — show or hide it, click rings, size and smoothing. The cursor is redrawn from data,
   so it stays sharp when zoomed.
-- **Camera** — shape, corner, size, mirror; and **Parts** to hide or move the camera for part of
-  the video (**Hide camera** / **Move camera**).
+- **Camera** — shape, corner, size, mirror; and **Hide** or **Move** it for part of the
+  video, from the playhead.
 - **Captions** — automatic captions (see below).
 
 ### Split, delete, speed, volume
@@ -188,16 +193,16 @@ Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧�
 ![Cuts and speed](guide-images/11-editor-cut-and-speed.png)
 
 1. Put the playhead where you want and press **S** (or **Split**) to split the clip.
-2. Click a part. In the **Clip** tab:
+2. Click a part. In the panel on the right:
    - **Speed** 0.5× – 4× (voices keep their pitch),
    - **Volume** 0–200% or **Mute**,
-   - **Delete Part** (or the **Delete** button on the part) cuts it out.
+   - **Delete Part** (or the **Delete** key) cuts it out.
 3. A cut part stays on the timeline, striped; click **Restore** to bring it back. Right-click a
-   split line to remove it. **Final length** shows how long the finished video is.
+   split line to remove it. **Final** next to the time shows how long the finished video is.
 
 ### Clean up the microphone
 
-In the **Clip** tab, under **Microphone** (nothing needs to be selected):
+In the **Voice** card (nothing needs to be selected):
 - **Reduce noise** keeps only your voice: fans, hum and keyboard sounds go. Leave it off when you
   record singing or an instrument, because it removes those too.
 - **Full, even volume** makes your voice as loud as in other videos, soft and loud words alike,
@@ -223,8 +228,8 @@ Click **Crop** in the toolbar, drag the frame (or its corners), or lock it to Fr
 
 ![Portrait](guide-images/13-editor-portrait.png)
 
-Choose **Portrait 9:16** in the toolbar. The screen fills the top and follows the cursor; your
-camera fills the bottom (set its height in the **Camera** tab). The output becomes 1080×1920.
+Choose **Portrait 9:16** in the **Landscape** menu of the toolbar. The screen fills the top and follows the cursor; your
+camera fills the bottom (set its height in the **Camera** card). The output becomes 1080×1920.
 One recording can be exported both landscape and portrait.
 
 ### Automatic captions
@@ -232,10 +237,10 @@ One recording can be exported both landscape and portrait.
 ![Captions](guide-images/12-editor-captions.png)
 
 Requires **macOS 26**.
-1. **Captions** tab → pick the language (English, Indonesian and about 50 more) → **Make Captions**.
+1. **Captions** card → pick the language (English, Indonesian and about 50 more) → **Make Captions**.
    The first time, the language's model downloads once.
 2. Speech is recognised **on your Mac**; nothing is sent anywhere.
-3. Edit the text right in the **Lines** list; move or retime lines on the Captions track.
+3. Edit the text right in the list; move or retime lines on the Captions track.
 4. Choose **Show in the video**, the position (bottom or top) and the text size, or
    **Export Subtitles (.srt)**.
 
@@ -243,7 +248,7 @@ Note: some languages (Indonesian, for example) come without punctuation, and rec
 words — read the lines before you export.
 
 ### Preview
-- **1/4 · Half · Full** — preview quality (lower plays big recordings more smoothly). Exports are
+- **⋯ › Preview Quality** — 1/4, Half or Full (lower plays big recordings more smoothly). Exports are
   always full quality.
 - **⤢** (⌃⌘F) — play full screen. **Space** plays/pauses, ←/→ jump, **Esc** comes back.
 - Editor keys: **Space** play/pause, **←/→** one frame, **⇧←/⇧→** one second.
@@ -264,7 +269,7 @@ picked. You can also right-click a recording in the Library.
 | **Slack & chat** | H.264 1080p, small files |
 | **GIF** | 10 fps, up to 960 px |
 
-- **Output size** (toolbar): Original, 4K, 1440p, 1080p (upright sizes in portrait).
+- **Size** (in the export window): Original, 4K, 1440p, 1080p (upright sizes in portrait).
 - Export progress shows in the toolbar and in the notch; click **✕** (or **Cancel**) to stop it. When
   it's done, click **Show in Finder**. A new export replaces the earlier file only once it's complete.
 - Exported files are saved next to the `.bks` project.
@@ -279,7 +284,7 @@ Open them from the menu bar › **Settings…** (⌘,) or **Options** (⋯) in t
 
 ![Settings](guide-images/04-settings-general.png)
 
-- **General** — what happens when a recording stops, the countdown, opening the recorder when
+- **General** — the appearance (Dark, Light or System), what happens when a recording stops, the countdown, opening the recorder when
   Bakso starts, opening at login, the **save folder** (**Change…**), updates and feedback.
 - **Recording** — tracks recorded by default (system audio, microphone, camera, key presses) and
   the master quality (HEVC 10-bit recommended; ProRes for professional workflows), and
