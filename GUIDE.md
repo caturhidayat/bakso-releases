@@ -172,7 +172,8 @@ Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧�
   nothing, it says so here.
 - **Zoom**, **Camera** and **Captions** — blocks on their own tracks. Click empty space to add one,
   drag a block to move it, drag its edges to change its length, press **Delete** to remove it.
-- **+ Add** puts a zoom, a camera part or a caption at the playhead.
+- **Overlays** — texts, arrows, boxes and blurs (see below). Those that show together lie on rows.
+- **+ Add** puts a zoom, a camera part, a caption or an overlay at the playhead.
 - Zoom the timeline with −/+ (⌘− / ⌘+) or the slider.
 
 ### Settings on the right
@@ -185,6 +186,7 @@ timeline to see only its settings, and **‹** (or **Esc**) to go back.
 - **Zoom** — **From Clicks** adds a zoom at every click; **Add** puts one at the playhead.
   Select a zoom to set its magnification and whether it follows **the cursor** or **the centre**.
   Bakso tells you how far you can zoom and stay pixel-sharp at the chosen output size.
+- **Overlays** — add a text, an arrow, a box or a blur (see below).
 - **Cursor** — show or hide it, click rings, size and smoothing. The cursor is redrawn from data,
   so it stays sharp when zoomed.
 - **Camera** — shape, corner, size, mirror; and **Hide** or **Move** it for part of the
@@ -219,6 +221,25 @@ original again. The first time takes a moment for a long recording.
 To choose what new recordings, Instant files and live streams start with, set it in
 **Settings › Recording › Microphone clean-up**. An Instant file or a stream made without the
 editable copy can't be changed afterwards.
+
+### Texts, arrows, boxes and blurs
+
+![Overlays](guide-images/17-editor-overlays.png)
+
+1. Put the playhead where it should appear, then **+ Add** (or the **Overlays** card) → **Text**,
+   **Arrow**, **Box** or **Blur**.
+2. With the video paused, drag it into place; drag its round handles to resize or aim it.
+   Double-click a text to edit it.
+3. On the timeline, drag its block to move it in time, or the block's edges to change how long it shows.
+
+- They stick to what is on the screen, so they move and grow with it when the video zooms.
+- **Box** can **dim everything else**. **Text** can have a label behind it, or stand alone.
+- **Blur** hides something private, such as a name or an address. It stays where you put it: play that
+  part through to check that nothing scrolls out from under it. For passwords and keys, turn on
+  **Solid block instead**.
+- A blur is in the exported video only. The recording itself (the .bks file) still has the original
+  picture, so share the export, not the project.
+- Up to 8 can show at once.
 
 ### Crop
 

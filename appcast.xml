@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.2.0</title>
+      <pubDate>Sun, 27 Dec 2026 20:53:54 +0700</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Texts, arrows, boxes and blurs on your video.</p><ul><li>New: + Add puts a text, an arrow, a box or a blur on the video. Drag it into place, and set when it shows on the new Overlays row</li><li>They stick to what is on the screen, so they move and grow with it when the video zooms</li><li>A box can dim everything around it</li><li>A blur hides something private, such as a name or an address. For passwords and keys, turn it into a solid block. Share the exported video, not the project: the recording itself keeps the original picture</li><li>Fixed: the Delete key removes what you picked on the timeline</li><li>Fixed: while you type a text or a caption, Space and letters no longer reach the editor&#x27;s shortcuts</li><li>Guide, with a new picture: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.2.0/Bakso-0.2.0.dmg" type="application/octet-stream" sparkle:edSignature="unSQ01gCNghSefSM/ksl4Yv7S+900RSNVy4eAd7gLum2VZQJ9BZ3u0agTYHKIRQbOMelA5Ed/kawy2dg3XT+BQ==" length="5274653" />
+    </item>
+    <item>
       <title>Bakso 0.1.10</title>
       <pubDate>Sun, 27 Dec 2026 19:38:59 +0700</pubDate>
       <sparkle:version>11</sparkle:version>
