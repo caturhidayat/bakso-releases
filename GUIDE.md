@@ -167,6 +167,9 @@ Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧�
 ### Timeline
 - **Clip** — the recording as a strip of frames. Drag the **handles** at either end to
   **trim**. Click or drag to move the playhead, which shows the time to a tenth of a second.
+- **Voice** — how loud your voice is, as it will sound: the flat parts are pauses, good places to
+  split. Drag to move the playhead, click for the voice's settings. If the microphone recorded
+  nothing, it says so here.
 - **Zoom**, **Camera** and **Captions** — blocks on their own tracks. Click empty space to add one,
   drag a block to move it, drag its edges to change its length, press **Delete** to remove it.
 - **+ Add** puts a zoom, a camera part or a caption at the playhead.

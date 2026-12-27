@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.10</title>
+      <pubDate>Sun, 27 Dec 2026 19:38:59 +0700</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>See your voice on the timeline.</p><ul><li>New: a Voice row under the clip shows how loud your voice is, as it will sound. The flat parts are pauses, so you can see where to split</li><li>It follows Full, even volume, Reduce noise and the volume of each part. Parts you cut or trim turn grey</li><li>Drag along it to move the playhead, or click it for the voice&#x27;s settings</li><li>If the microphone recorded nothing, the row tells you as soon as you open the recording</li><li>Guide, with new pictures: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.10/Bakso-0.1.10.dmg" type="application/octet-stream" sparkle:edSignature="cDhVlexAP7ESGOnmu/hezEruJ8Gx39yIFnEHf1X90mjSU45DhAaOUDTvHppTjuRpPNBEAvTQxFQIW17bZQXEBA==" length="5097056" />
+    </item>
+    <item>
       <title>Bakso 0.1.9</title>
       <pubDate>Sun, 27 Dec 2026 17:28:37 +0700</pubDate>
       <sparkle:version>10</sparkle:version>
