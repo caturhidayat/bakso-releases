@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.1.9</title>
+      <pubDate>Sun, 27 Dec 2026 17:28:37 +0700</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Smooth playback across your cuts.</p><ul><li>Fixed: in the editor, the video paused for about half a second at every part you had cut out. It now plays straight through</li><li>Fixed: a small stutter where the speed changes</li><li>Fixed: the play button goes back to Play when the video ends</li><li>Exported videos were never affected</li><li>Guide: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.1.9/Bakso-0.1.9.dmg" type="application/octet-stream" sparkle:edSignature="XBovmwiR/JC7KDW3J34bD7NFbZvtf/xQNKh5J4zcAXP8VjIB7ducE+JJZwepyZzIMXBq1q21uWyYi3Pfaz9EBA==" length="5058518" />
+    </item>
+    <item>
       <title>Bakso 0.1.8</title>
       <pubDate>Wed, 23 Dec 2026 22:42:50 +0700</pubDate>
       <sparkle:version>9</sparkle:version>
