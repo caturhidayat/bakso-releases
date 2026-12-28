@@ -39,6 +39,8 @@ the row to move it, press **Esc** to close it. From left to right:
      **Keep Editable Copy** (in Options, on by default) also saves the full-quality project, so you
      can edit it later. Turn it off to save only the MP4: much less disk space and work for your
      Mac, but the recording can't be edited in Bakso.
+     An hour's project takes roughly 4–6 GB, or 11–13 GB with a 1080p camera; more if the screen
+     moves a lot.
    - **Live** — streams to YouTube while you record. See [Go live](#go-live-to-youtube-early-test).
 2. **What to record**
    - **Display** — a whole screen. With more than one monitor, click **Display**, then click

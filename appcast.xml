@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.3.1</title>
+      <pubDate>Mon, 28 Dec 2026 22:04:38 +0700</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Much smaller recordings with the camera.</p><ul><li>The camera takes less than half the space it did: about 7 GB an hour at 1080p instead of 18. What&#x27;s gone is mostly the sensor&#x27;s noise. The screen is recorded exactly as before</li><li>An hour of screen, sound and camera is now roughly 11 to 13 GB instead of 22 to 24. Recordings you already have stay as they are</li><li>Guide: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.3.1/Bakso-0.3.1.dmg" type="application/octet-stream" sparkle:edSignature="b9m2EoziHCjJd0uuK9YHM2XFxNcMrFYfMqyVRHA48ixsgOUi053NnYpZObEz04lWM1H9Fdqm0G4oU4ABDQJaAw==" length="5309950" />
+    </item>
+    <item>
       <title>Bakso 0.3.0</title>
       <pubDate>Mon, 28 Dec 2026 19:34:29 +0700</pubDate>
       <sparkle:version>13</sparkle:version>
