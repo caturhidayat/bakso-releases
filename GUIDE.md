@@ -281,7 +281,7 @@ words — read the lines before you export.
 ### Preview
 - **⋯ › Preview Quality** — 1/4, Half or Full (lower plays big recordings more smoothly). Exports are
   always full quality.
-- **⤢** (⌃⌘F) — play full screen. **Space** plays/pauses, ←/→ jump, **Esc** comes back.
+- **⤢** (⌃⌘F) — play full screen. **Space** plays/pauses, ←/→ jump, **Esc** (or ⌃⌘F) comes back.
 - Editor keys: **Space** play/pause, **←/→** one frame, **⇧←/⇧→** one second.
 
 ## 5. Export

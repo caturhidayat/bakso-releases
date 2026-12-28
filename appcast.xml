@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.3.2</title>
+      <pubDate>Mon, 28 Dec 2026 22:25:21 +0700</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Full screen that moves the way you&#x27;d expect.</p><ul><li>Full screen in the editor (⤢ or ⌃⌘F) now grows out of the video&#x27;s place in the editor, and shrinks back into it. A playing video keeps playing, and Esc turns it around halfway</li><li>⌃⌘F also leaves full screen</li><li>Full screen no longer moves to a space of its own, so other apps can come in front of it with ⌘Tab</li><li>Guide: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.3.2/Bakso-0.3.2.dmg" type="application/octet-stream" sparkle:edSignature="bDJYqiUiCTG/ER5A78AUXl037zvK9PHtRJOPABwBuTkts8vOX2ryHODpoi+wQFVqrDUuGYMKrF2B8DvDG+oEBg==" length="5325220" />
+    </item>
+    <item>
       <title>Bakso 0.3.1</title>
       <pubDate>Mon, 28 Dec 2026 22:04:38 +0700</pubDate>
       <sparkle:version>14</sparkle:version>
