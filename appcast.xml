@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.3.0</title>
+      <pubDate>Mon, 28 Dec 2026 19:34:29 +0700</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Know that you&#x27;re recording, and that you can be heard.</p><ul><li>New: the notch warns you when the microphone gives no sound (muted, or turned down) or is disconnected. It drops down for a moment to say which, and an orange microphone stays until it works again. It doesn&#x27;t mind you being quiet</li><li>New: a grey microphone in the notch when you record without one</li><li>New: a short sound says when recording begins. It isn&#x27;t in the recording: start talking after the second note. Turn it off in Settings › General</li><li>New: while the camera opens, its bubble shows the Bakso logo instead of an empty outline</li><li>Guide: github.com/caturhidayat/bakso-releases/blob/main/GUIDE.md</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.3.0/Bakso-0.3.0.dmg" type="application/octet-stream" sparkle:edSignature="okBPCjt4YPEp0DXxDq5rOhMyRLugw7h1mhr7EP9G8dr4t48IXnRHmXhHmi3LwMJafHpjsN6SIBkY7xPhVwxhAg==" length="5309945" />
+    </item>
+    <item>
       <title>Bakso 0.2.0</title>
       <pubDate>Sun, 27 Dec 2026 20:53:54 +0700</pubDate>
       <sparkle:version>12</sparkle:version>

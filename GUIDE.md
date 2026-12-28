@@ -1,7 +1,7 @@
 # Bakso User Guide
 
 Bakso records your Mac's screen as sharp as the original, then helps you tidy it up, cut it and
-share it. This guide covers the **0.1.x** beta (macOS 14 or later).
+share it. This guide covers the **0.3.x** beta (macOS 14 or later).
 
 **Contents:** [Install](#1-install) · [Record](#2-record) · [Library](#3-library-recordings) ·
 [Editor](#4-editor) · [Export](#5-export) · [Settings](#6-settings) · [Shortcuts](#7-shortcuts) ·
@@ -54,7 +54,8 @@ the row to move it, press **Esc** to close it. From left to right:
    the recorder is back when you close the library.
 5. **Options** (⋯) — the countdown (Off, 3, 5 or 10 seconds), what the mode adds, the devices and
    Settings.
-6. The teal button **starts recording** (or press ⌥⌘R in any app).
+6. The teal button **starts recording** (or press ⌥⌘R in any app). A short sound tells you it has
+   begun; it isn't in the recording, and you can turn it off in **Settings › General**.
 
 ![Choosing a display](guide-images/16-display-picker.png)
 
@@ -62,6 +63,7 @@ the row to move it, press **Esc** to close it. From left to right:
 
 With the camera on, its bubble shows on screen before and during recording. Its default shape is
 the **bakso** bun; circle, rounded square and rectangle are there too.
+- While the camera is opening, the bubble shows the Bakso logo.
 - **Hover over the bubble** for a small toolbar: smaller, larger, shape, mirror, camera off.
 - **Drag the bubble** to another corner; it snaps to the nearest one.
 - The bubble is **not captured** in the screen video. The camera is recorded as its own track and
@@ -73,6 +75,9 @@ the **bakso** bun; circle, rounded square and rectangle are there too.
 
 - A red dot and the recording time sit beside the **notch**. Hover over the notch for **Pause** and
   **Stop**. (On a Mac without a notch, the island is a pill at the top centre.)
+- **Is your voice being recorded?** An orange microphone beside the red dot means it isn't: the
+  microphone gives no sound at all (muted, or turned down) or was disconnected. The notch drops
+  down for a moment to say which. A grey microphone only means you're recording without one.
 - Shortcuts: **⌥⌘P** pause/resume, **⌥⌘.** stop; **⌥⌘R** stops too.
 - The menu bar has **Stop Recording** and **Pause**.
 
