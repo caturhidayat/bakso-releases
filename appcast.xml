@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.3.4</title>
+      <pubDate>Tue, 29 Dec 2026 20:22:24 +0700</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A timeline that zooms both ways.</p><ul><li>The timeline&#x27;s zoom slider now starts in the middle, with your whole recording filling the timeline. Slide left to make it narrower, right to see more detail</li><li>The playhead keeps its place while you zoom</li><li>The timeline follows the playhead as the video plays and when you jump. If you scroll away during playback, it stays where you put it</li><li>Zoomed in, the ruler shows tenths of a second instead of repeating the same number</li><li>Guide: bakso.apleakasi.com/guide</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.3.4/Bakso-0.3.4.dmg" type="application/octet-stream" sparkle:edSignature="67ZfXLtsnsMmlPRBBmydJiT9DX1XA2ueigeN/rr1AWOcm3J6+IjkoumC+KYM9rqcP+SuLXV2EyYAW9a8nAvcBw==" length="5367004" />
+    </item>
+    <item>
       <title>Bakso 0.3.3</title>
       <pubDate>Tue, 29 Dec 2026 11:10:56 +0700</pubDate>
       <sparkle:version>16</sparkle:version>

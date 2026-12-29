@@ -181,7 +181,9 @@ Every change is saved as you go and can be **undone** (⌘Z) / **redone** (⇧�
   drag a block to move it, drag its edges to change its length, press **Delete** to remove it.
 - **Overlays** — texts, arrows, boxes and blurs (see below). Those that show together lie on rows.
 - **+ Add** puts a zoom, a camera part, a caption or an overlay at the playhead.
-- Zoom the timeline with −/+ (⌘− / ⌘+) or the slider.
+- Zoom the timeline with −/+ (⌘− / ⌘+) or the slider. In the middle, where it starts, the timeline
+  fills its area; to the left it gets narrower, to the right you see more detail. The playhead keeps its place as you
+  zoom, and the timeline follows it as it plays.
 
 ### Settings on the right
 Click a card's name to unfold it; a folded card says what it is set to. Click something on the
