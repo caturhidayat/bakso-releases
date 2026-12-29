@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.3.3</title>
+      <pubDate>Tue, 29 Dec 2026 11:10:56 +0700</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Send feedback without leaving Bakso.</p><ul><li>Send Feedback… now goes straight to Bakso&#x27;s developer. No account and no browser needed</li><li>Add your email if you&#x27;d like a reply. You can read everything before it is sent, and your recordings are never included</li><li>If sending fails, your text stays and can be copied</li><li>Crash reports go the same way, and only when you press Send</li><li>Send Feedback… is also in the Library&#x27;s sidebar</li><li>Guide: bakso.apleakasi.com/guide</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.3.3/Bakso-0.3.3.dmg" type="application/octet-stream" sparkle:edSignature="ip50e8SePscFSx1Uu4op+UGNLkiCuHpllXfUJMQ/tcIzMcERSb4LPgQa1CYjsv/8jveddDIjFdK6gs0T8qTxCg==" length="5355119" />
+    </item>
+    <item>
       <title>Bakso 0.3.2</title>
       <pubDate>Mon, 28 Dec 2026 22:25:21 +0700</pubDate>
       <sparkle:version>15</sparkle:version>

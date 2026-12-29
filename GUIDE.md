@@ -352,9 +352,10 @@ Change any of them in **Settings › Shortcuts**: click a shortcut and press the
 - **Updates** — Bakso checks for updates once a day and installs them in place; your permissions
   stay granted. Check now from the menu bar › **Check for Updates…**. Every update is verified
   with Bakso's signing key before it installs.
-- **Send Feedback…** (menu bar or Settings) — pick Bug / Idea / Other, write a message and include
-  system info if you like. See everything under **What will be sent**, then **Open GitHub Issue**
-  or **Copy** it into a chat or an email.
+- **Send Feedback…** (menu bar, Settings, or the Library's sidebar) — pick Bug / Idea / Other, write
+  a message and press **Send**. It goes straight to Bakso's developer, without an account or leaving
+  the app. Add your email if you'd like a reply, and system info if you like; **What will be sent**
+  shows everything first. Your recordings are never included.
 - **After a crash**, Bakso asks whether you'd like to send a report. Nothing is sent without your
   say-so, and you can turn the question off in Settings.
 
