@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.3.5</title>
+      <pubDate>Tue, 29 Dec 2026 21:44:46 +0700</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Recordings that take half the space, if you want them to.</p><ul><li>New in Settings › Recording › Master file: &quot;HEVC 10-bit, smaller files&quot;. Recordings take about half the space, camera included, and text stays sharp. A little detail is lost when a lot moves on screen</li><li>The default is still HEVC 10-bit at full quality, and recordings you already have don&#x27;t change</li><li>Guide: bakso.apleakasi.com/guide</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.3.5/Bakso-0.3.5.dmg" type="application/octet-stream" sparkle:edSignature="7slVF2oiWapshm9BCMJT87YhOn5iNguFajqk+odfoibQGMXQLqE/fv98EqHNHB8l62nuRcghfYWbF9PRPYNECg==" length="5366934" />
+    </item>
+    <item>
       <title>Bakso 0.3.4</title>
       <pubDate>Tue, 29 Dec 2026 20:22:24 +0700</pubDate>
       <sparkle:version>17</sparkle:version>

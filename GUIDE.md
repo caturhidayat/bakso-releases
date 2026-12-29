@@ -40,7 +40,8 @@ the row to move it, press **Esc** to close it. From left to right:
      can edit it later. Turn it off to save only the MP4: much less disk space and work for your
      Mac, but the recording can't be edited in Bakso.
      An hour's project takes roughly 4–6 GB, or 11–13 GB with a 1080p camera; more if the screen
-     moves a lot.
+     moves a lot. Short on space? Settings › **Recording** › **HEVC 10-bit, smaller files** takes
+     about half.
    - **Live** — streams to YouTube while you record. See [Go live](#go-live-to-youtube-early-test).
 2. **What to record**
    - **Display** — a whole screen. With more than one monitor, click **Display**, then click
@@ -320,7 +321,8 @@ Open them from the menu bar › **Settings…** (⌘,) or **Options** (⋯) in t
 - **General** — the appearance (Dark, Light or System), what happens when a recording stops, the countdown, opening the recorder when
   Bakso starts, opening at login, the **save folder** (**Change…**), updates and feedback.
 - **Recording** — tracks recorded by default (system audio, microphone, camera, key presses) and
-  the master quality (HEVC 10-bit recommended; ProRes for professional workflows), and
+  the master quality (HEVC 10-bit recommended; **smaller files** for about half the size, with a little less
+  detail when a lot moves; ProRes for professional workflows), and
   **Microphone clean-up**.
 - **Export** — the default preset.
 - **Shortcuts** — change every shortcut (see below).
