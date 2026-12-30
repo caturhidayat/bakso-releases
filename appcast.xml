@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.4.3</title>
+      <pubDate>Wed, 30 Dec 2026 22:15:57 +0700</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A smaller recorder.</p><ul><li>The sound has its own small row on top: turn the microphone and the system audio on or off, and see which microphone is used. Click its name to pick another one or set its clean-up</li><li>Display, Window and Area are now one button that shows what you&#x27;ve chosen. Click it to change; your open windows are in its menu</li><li>Fixed: the recorder could say Window or Area when none had been picked yet and the whole display would be recorded</li><li>Guide: bakso.apleakasi.com/guide</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.4.3/Bakso-0.4.3.dmg" type="application/octet-stream" sparkle:edSignature="aQ+kLtkAC85oMgJgmVxHC1JKLpuq6eVJ/33YQ/Kx5tYSwx6wqwjBSuL5JWu0POFE2w+hHz9/9O0n8qbQr+9TCw==" length="5642698" />
+    </item>
+    <item>
       <title>Bakso 0.4.2</title>
       <pubDate>Wed, 30 Dec 2026 21:22:03 +0700</pubDate>
       <sparkle:version>21</sparkle:version>

@@ -30,8 +30,16 @@ shows in the **Dock**; click the Dock icon to open the recorder.
 ![The recorder](guide-images/01-recorder-window.png)
 
 Open the **recorder** from the menu bar › **New Recording…** (⌘N), by clicking Bakso in the Dock,
-or let it open when Bakso starts. It's one floating row: point at an icon to see what it is, drag
-the row to move it, press **Esc** to close it. From left to right:
+or let it open when Bakso starts. It floats over your windows: point at an icon to see what it is, drag
+it to move it, press **Esc** to close it.
+
+The small row on top is for the sound:
+
+- **Microphone** — click the icon to turn it on or off. Click its name to pick another one; the
+  same menu has the [clean-up](#clean-up-the-microphone) switches.
+- **System audio** — sound from apps and the Mac, on or off.
+
+The main row, from left to right:
 
 1. **Mode**
    - **Studio** — record first, then polish it in the editor (backgrounds, zoom, cuts, captions…).
@@ -43,16 +51,12 @@ the row to move it, press **Esc** to close it. From left to right:
      moves a lot. Short on space? Settings › **Recording** › **HEVC 10-bit, smaller files** takes
      about half.
    - **Live** — streams to YouTube while you record. See [Go live](#go-live-to-youtube-early-test).
-2. **What to record**
-   - **Display** — a whole screen. With more than one monitor, click **Display**, then click
-     **Record this display** on the screen you want.
-   - **Window** — one window; it's recorded even when other windows cover it. Click to pick it
-     from a list.
+2. **What to record** — the button shows what is chosen; click it to change it:
+   - **Display** — a whole screen. With more than one monitor, click **Record this display** on the
+     screen you want.
+   - **Window** — pick one from the list; it's recorded even when other windows cover it.
    - **Area** — drag a rectangle on the screen, then press **Return** (Esc cancels).
-   - Click the chosen one again to pick another screen, window or area.
-3. **Camera**, **microphone** and **system audio** (sound from apps and the Mac) — click to turn
-   each on or off. Right-click the camera or the microphone to pick another one; the microphone's
-   menu also has the [clean-up](#clean-up-the-microphone) switches.
+3. **Camera** — click to turn it on or off, right-click to pick another one.
 4. **Recordings** opens your [library](#3-library-recordings). The recorder and the camera close;
    the recorder is back when you close the library.
 5. **Options** (⋯) — the countdown (Off, 3, 5 or 10 seconds), what the mode adds, the devices and
