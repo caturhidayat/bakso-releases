@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.4.2</title>
+      <pubDate>Wed, 30 Dec 2026 21:22:03 +0700</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A cleaner cursor.</p><ul><li>Fixed: a faint line could show around the cursor, most visible with the text cursor on a plain background</li><li>Recordings you already have are fixed too: open one and export it again. Instant MP4s made earlier keep the line, unless you kept the editable copy</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.4.2/Bakso-0.4.2.dmg" type="application/octet-stream" sparkle:edSignature="pUC0wxn8eMR2Ph15R/rl5DzwI6GtKgNFqtW1Qp78THV6xwjRRrZkQJYzfXbfuiUk7biM5TMVKj5kOJEqmZg0AA==" length="5587168" />
+    </item>
+    <item>
       <title>Bakso 0.4.1</title>
       <pubDate>Wed, 30 Dec 2026 21:03:41 +0700</pubDate>
       <sparkle:version>20</sparkle:version>
