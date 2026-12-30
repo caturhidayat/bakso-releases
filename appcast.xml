@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.4.0</title>
+      <pubDate>Wed, 30 Dec 2026 19:43:34 +0700</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new look, and an export window that tells you the size first.</p><ul><li>New: Bakso wears Liquid Glass on macOS 26 and later. The recorder bar, the toolbars, the camera&#x27;s controls and the panels over your video are glass, dark or light. On macOS 14 and 15 Bakso keeps its solid look</li><li>New: the export window. Pick a format and a resolution from cards, with icons, and switch between Video and Share (YouTube, X, chat, GIF)</li><li>New: see about how big the export will be before you save it</li><li>Export and Crop open inside the editor, over your video</li><li>Fixed: a GIF export could fail when the recording was trimmed at certain points</li><li>Fixed: the Library&#x27;s title ran into the thumbnails while scrolling</li><li>Guide, with new pictures: bakso.apleakasi.com/guide</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.4.0/Bakso-0.4.0.dmg" type="application/octet-stream" sparkle:edSignature="EUYNKRb/g7fpxbW+KUXKzYZyB8CeRkM6EIWk4L6qFsf+L3PqZ8SqbIGGLu8F/ga8cOd8hWigIw88t3ewQrtPCQ==" length="5592170" />
+    </item>
+    <item>
       <title>Bakso 0.3.5</title>
       <pubDate>Tue, 29 Dec 2026 21:44:46 +0700</pubDate>
       <sparkle:version>18</sparkle:version>

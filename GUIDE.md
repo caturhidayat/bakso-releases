@@ -1,7 +1,7 @@
 # Bakso User Guide
 
 Bakso records your Mac's screen as sharp as the original, then helps you tidy it up, cut it and
-share it. This guide covers the **0.3.x** beta (macOS 14 or later).
+share it. This guide covers the **0.4.x** beta (macOS 14 or later).
 
 **Contents:** [Install](#1-install) · [Record](#2-record) · [Library](#3-library-recordings) ·
 [Editor](#4-editor) · [Export](#5-export) · [Settings](#6-settings) · [Shortcuts](#7-shortcuts) ·
@@ -289,9 +289,16 @@ words — read the lines before you export.
 
 ## 5. Export
 
-Click **Export** in the editor's toolbar (⌘E), pick what the video is for, then click **Export**.
-Each choice shows the size the video will have. Your default preset (Settings › Export) is already
-picked. You can also right-click a recording in the Library.
+![The export window](guide-images/18-export.png)
+
+Click **Export** in the editor's toolbar (⌘E), pick a **Format** and a **Resolution**, then click
+**Save Video**. The switch beside Format goes between **Video** (Original, Crisp, Compatible) and
+**Share** (YouTube, X, Slack & chat, GIF). Your default preset (Settings › Export) is already picked. You can also right-click a
+recording in the Library.
+
+At the top you see the recording's size and about how big the export will be. Bakso works that
+out by exporting a few short samples, so it takes a moment and can be off by a fifth or so, more for
+a recording that changes a lot from one part to the next.
 
 | Preset | For |
 | --- | --- |
@@ -303,7 +310,8 @@ picked. You can also right-click a recording in the Library.
 | **Slack & chat** | H.264 1080p, small files |
 | **GIF** | 10 fps, up to 960 px |
 
-- **Size** (in the export window): Original, 4K, 1440p, 1080p (upright sizes in portrait).
+- **Resolution**: Original, 1080p, 1440p, 4K (upright sizes in portrait), each with its exact size.
+  Recordings are never enlarged, so sizes above the recording or a platform's limit can't be picked.
 - Export progress shows in the toolbar and in the notch; click **✕** (or **Cancel**) to stop it. When
   it's done, click **Show in Finder**. A new export replaces the earlier file only once it's complete.
 - Exported files are saved next to the `.bks` project.
@@ -318,8 +326,8 @@ Open them from the menu bar › **Settings…** (⌘,) or **Options** (⋯) in t
 
 ![Settings](guide-images/04-settings-general.png)
 
-- **General** — the appearance (Dark, Light or System), what happens when a recording stops, the countdown, opening the recorder when
-  Bakso starts, opening at login, the **save folder** (**Change…**), updates and feedback.
+- **General** — the appearance (Dark, Light or System), what happens when a recording stops, the countdown and
+  the start sound, opening the recorder when Bakso starts, opening at login, the **save folder** (**Change…**), updates and feedback.
 - **Recording** — tracks recorded by default (system audio, microphone, camera, key presses) and
   the master quality (HEVC 10-bit recommended; **smaller files** for about half the size, with a little less
   detail when a lot moves; ProRes for professional workflows), and
