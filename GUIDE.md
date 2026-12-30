@@ -57,7 +57,7 @@ the row to move it, press **Esc** to close it. From left to right:
    the recorder is back when you close the library.
 5. **Options** (⋯) — the countdown (Off, 3, 5 or 10 seconds), what the mode adds, the devices and
    Settings.
-6. The teal button **starts recording** (or press ⌥⌘R in any app). A short sound tells you it has
+6. The red button **starts recording** (or press ⌥⌘R in any app). A short sound tells you it has
    begun; it isn't in the recording, and you can turn it off in **Settings › General**.
 
 ![Choosing a display](guide-images/16-display-picker.png)
@@ -96,7 +96,7 @@ Live streams your screen, camera, microphone and system audio at 30 fps, in 1080
    keychain and never shown again. Treat it like a password: anyone who has it can stream to your
    channel.
 4. In **Options** (⋯), pick the **Stream Quality** your upload speed can carry (see the table below).
-5. Click the teal button to **go live**. Check the picture and sound in YouTube Studio, which runs some seconds behind.
+5. Click the red button to **go live**. Check the picture and sound in YouTube Studio, which runs some seconds behind.
 6. **Stop** in the island ends the stream. End the broadcast in YouTube Studio too.
 
 - **Only that button, with Live chosen, starts a stream.** The start shortcut always just records.

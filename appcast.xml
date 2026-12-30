@@ -6,6 +6,15 @@
     <description>Bakso updates</description>
     <language>en</language>
     <item>
+      <title>Bakso 0.4.1</title>
+      <pubDate>Wed, 30 Dec 2026 21:03:41 +0700</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Calmer colours: Bakso looks more like the rest of your Mac.</p><ul><li>The record button is red, in the recorder bar and when you choose a display</li><li>The recorder bar is clearer glass in standard greys, instead of teal</li><li>Settings and the Library use the accent colour you chose in System Settings</li><li>Teal stays where it helps: Export, Save, and what you&#x27;ve chosen in the editor</li><li>Guide, with new pictures: bakso.apleakasi.com/guide</li></ul>]]></description>
+      <enclosure url="https://github.com/caturhidayat/bakso-releases/releases/download/v0.4.1/Bakso-0.4.1.dmg" type="application/octet-stream" sparkle:edSignature="1k3OH0d4bQFEoRPsOKOgu83KlZOhNdMO7HX4hfQ/Wat8zgCsHR2nSmi8KR8j3/T2VRY3VtNoYbaE0bbXUO3dCw==" length="5586984" />
+    </item>
+    <item>
       <title>Bakso 0.4.0</title>
       <pubDate>Wed, 30 Dec 2026 19:43:34 +0700</pubDate>
       <sparkle:version>19</sparkle:version>
